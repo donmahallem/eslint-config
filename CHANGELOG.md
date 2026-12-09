@@ -1,3 +1,10 @@
+## [2.3.462](https://github.com/donmahallem/eslint-config/compare/v2.3.461...v2.3.462) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to ~8.75.0 ([#1545](https://github.com/donmahallem/eslint-config/issues/1545)) ([90d8aec](https://github.com/donmahallem/eslint-config/commit/90d8aecbf361bf917b0126d7dddc20e8e98eb2d4))
+
 ## [2.3.461](https://github.com/donmahallem/eslint-config/compare/v2.3.460...v2.3.461) (2026-12-09)
 
 
