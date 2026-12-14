@@ -1,3 +1,9 @@
+## [2.3.465](https://github.com/donmahallem/eslint-config/compare/v2.3.464...v2.3.465) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** update dependency prettier to ~3.10.3 ([#1554](https://github.com/donmahallem/eslint-config/issues/1554)) ([a063b49](https://github.com/donmahallem/eslint-config/commit/a063b493575b373d10990cdd056e9bd23d1d9bee))
+
 ## [2.3.464](https://github.com/donmahallem/eslint-config/compare/v2.3.463...v2.3.464) (2026-12-14)
 
 ### Bug Fixes
