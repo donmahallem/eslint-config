@@ -1,3 +1,9 @@
+## [2.3.466](https://github.com/donmahallem/eslint-config/compare/v2.3.465...v2.3.466) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** update [@typescript-eslint](https://github.com/typescript-eslint) monorepo 8.75.0 to ~8.76.0 ([#1555](https://github.com/donmahallem/eslint-config/issues/1555)) ([c76e4ca](https://github.com/donmahallem/eslint-config/commit/c76e4ca87a3e498ca0b4c8c03035cfa1c0af495a))
+
 ## [2.3.465](https://github.com/donmahallem/eslint-config/compare/v2.3.464...v2.3.465) (2026-12-14)
 
 ### Bug Fixes
