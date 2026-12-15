@@ -1,3 +1,9 @@
+## [2.3.467](https://github.com/donmahallem/eslint-config/compare/v2.3.466...v2.3.467) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jsdoc to ~65.8.3 ([#1557](https://github.com/donmahallem/eslint-config/issues/1557)) ([7426dee](https://github.com/donmahallem/eslint-config/commit/7426dee3f97b4845df42884749205c1acb0b8429))
+
 ## [2.3.466](https://github.com/donmahallem/eslint-config/compare/v2.3.465...v2.3.466) (2026-12-15)
 
 ### Bug Fixes
