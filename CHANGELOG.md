@@ -1,3 +1,5 @@
+## [2.3.469](https://github.com/donmahallem/eslint-config/compare/v2.3.468...v2.3.469) (2026-12-16)
+
 ## [2.3.468](https://github.com/donmahallem/eslint-config/compare/v2.3.467...v2.3.468) (2026-12-15)
 
 ### Bug Fixes
