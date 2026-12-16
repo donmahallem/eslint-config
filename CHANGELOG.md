@@ -1,3 +1,11 @@
+# [3.0.0](https://github.com/donmahallem/eslint-config/compare/v2.3.470...v3.0.0) (2026-12-16)
+
+* feat!: upgrade to ESLint 10, mocha plugin v12, and clean dependencies ([#1558](https://github.com/donmahallem/eslint-config/issues/1558)) ([2e9b812](https://github.com/donmahallem/eslint-config/commit/2e9b812645901dea867c9adaaf4b61cba74189ae))
+
+### BREAKING CHANGES
+
+* Requires ESLint >=10.2.0 <11 and Node >=22. Upgrades eslint-plugin-mocha to v12 (using configs.recommended) and removes unused plugin dependencies.
+
 ## [2.3.470](https://github.com/donmahallem/eslint-config/compare/v2.3.469...v2.3.470) (2026-12-16)
 
 ### Bug Fixes
