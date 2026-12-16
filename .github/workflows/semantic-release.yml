@@ -29,6 +29,7 @@ jobs:
             - name: Test
               run: |
                   npm run lint
+                  npm test
             - name: Release
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -6,7 +6,7 @@ jobs:
         runs-on: ubuntu-latest
         strategy:
             matrix:
-                node: ['20', '22']
+                node: ['22', '24']
         name: Node ${{ matrix.node }} Tests
         timeout-minutes: 8
         steps:
@@ -20,6 +20,8 @@ jobs:
               run: npm ci
             - name: Npm Lint
               run: npm run lint
+            - name: Npm Test
+              run: npm run test:coverage
             #- name: Npm Docs
             #  run: |
             #      npm run docs
