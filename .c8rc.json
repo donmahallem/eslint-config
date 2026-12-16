@@ -1,0 +1,15 @@
+{
+    "include": [
+        "src/**/*.js"
+    ],
+    "exclude": [
+        "src/**/*.spec.js"
+    ],
+    "reporter": [
+        "json",
+        "html",
+        "text-summary",
+        "lcov"
+    ],
+    "all": true
+}

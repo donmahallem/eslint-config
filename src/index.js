@@ -7,18 +7,20 @@
 
 import { readFileSync } from 'node:fs';
 import { join as pathJoin } from 'node:path';
+import process from 'node:process';
 import eslint from '@eslint/js';
-import tseslint from 'typescript-eslint';
-import mochaPlugin from 'eslint-plugin-mocha';
+import { defineConfig } from 'eslint/config';
 import pluginChaiFriendly from 'eslint-plugin-chai-friendly';
 import headers from 'eslint-plugin-headers';
-// eslint-disable-next-line no-undef
-const packageInfo = JSON.parse(readFileSync(pathJoin(process.cwd(), 'package.json')));
+import mochaPlugin from 'eslint-plugin-mocha';
+import tseslint from 'typescript-eslint';
 
-export default tseslint.config(
+const packageInfo = JSON.parse(readFileSync(pathJoin(process.cwd(), 'package.json'), 'utf8'));
+
+export default defineConfig(
     eslint.configs.recommended,
     tseslint.configs.recommended,
-    mochaPlugin.configs.flat.recommended,
+    mochaPlugin.configs.recommended,
     pluginChaiFriendly.configs.recommendedFlat,
     {
         files: ['**/*.spec.ts'],
